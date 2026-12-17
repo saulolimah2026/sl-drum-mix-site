@@ -479,5 +479,6 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
   bar.addEventListener("click", e => { if (!ctx || !bufs.original) return; const r = bar.getBoundingClientRect(); pos = (e.clientX - r.left) / r.width * dur; prog.style.width = (pos / dur * 100) + "%"; tEl.textContent = fmt(pos); if (tocando) iniciar(); });
 }
 </script>
+<script src="https://saulolimah2026.github.io/outros.js"></script>
 </body>
 </html>
